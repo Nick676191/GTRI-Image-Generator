@@ -5,10 +5,10 @@
     "files": {
         "radar_iq": "example-data/s1_pulsed_with_fm.iq",
         "jammer_iq": "example-data/s1_pulsed_with_fm.iq",
-        "block_size_samples": 50000,
-        "blocks_to_read": 1,
+        "block_size_samples": 1000000,
+        "blocks_to_read": 0,
         "block_delay": 0,
-		"block_offset": 0,
+                "block_offset": 0,
         "antenna_file": "antenna_patterns/generic-40db.csv",
         "output_folder": "output",
         "output_returns": "returns.csv"
@@ -16,7 +16,7 @@
     "ph1_settings": {
         "actions": {
             "bandpassfilter": false,
-			"windowfilter": false,
+                        "windowfilter": false,
             "range_loss": false,
             "range_delay": true,
             "antenna_effects": true,
@@ -28,10 +28,10 @@
         },
         "radar": {
             "antenna_azimuth_calibration_offset": 0,
-            "antenna_az_block_size_deg": 360,
+            "antenna_az_block_size_deg": 3,
             "az_stare_time_us": 2000,
-            "min_dwell_length_us": 350,
-            "max_dwell_length_us": 450
+            "min_dwell_length_us": 950,
+            "max_dwell_length_us": 1050
         },
         "scenario": {
             "jammer_calibration_power_offset": 0,
@@ -46,7 +46,7 @@
             "frequency": 3025000000,
             "bandwidth": 15000000
         },
-		"windowfilter": {
+                "windowfilter": {
             "type": "MovingAverage",
             "length": 3
         }
