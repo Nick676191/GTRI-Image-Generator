@@ -3,12 +3,12 @@
     "scenario_name": "testing",
     "log_level": "INFO",
     "files": {
-        "radar_iq": "example-data/3GHz_2ms-01-15-20-12h12m23s690.iq",
-        "jammer_iq": "example-data/3GHz_2ms-01-15-20-12h12m23s690.iq",
-        "block_size_samples": 1000000,
+        "radar_iq": "../../iqGeneration/test/test_RADAR_iq.iq",
+        "jammer_iq": "../../iqGeneration/test/noise_jammer_BW3.iq",
+        "block_size_samples": 20000,
         "blocks_to_read": 0,
         "block_delay": 0,
-                "block_offset": 0,
+        "block_offset": 0,
         "antenna_file": "antenna_patterns/generic-40db.csv",
         "output_folder": "output",
         "output_returns": "returns.csv"
@@ -16,8 +16,8 @@
     "ph1_settings": {
         "actions": {
             "bandpassfilter": false,
-                        "windowfilter": false,
-            "range_loss": false,
+            "windowfilter": false,
+            "range_loss": true,
             "range_delay": true,
             "antenna_effects": true,
             "skin_return": true,
@@ -44,9 +44,9 @@
         },
         "bandpassfilter": {
             "frequency": 3025000000,
-            "bandwidth": 15000000
+            "bandwidth": 2e6
         },
-                "windowfilter": {
+            "windowfilter": {
             "type": "MovingAverage",
             "length": 3
         }

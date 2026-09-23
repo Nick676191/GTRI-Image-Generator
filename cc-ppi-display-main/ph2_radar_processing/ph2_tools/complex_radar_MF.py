@@ -18,6 +18,8 @@ def perform_matched_filter_radar_processing(config):
     outputfile = Path.joinpath(Path(files["output_folder"]), Path(files["output_returns"]))
 
     block_metadata = file_handling.get_blocks(tx_hdf5)
+
+    print(block_metadata[0][0])
     
     max_pri_block_0 = rx_hdf5[block_metadata[0][0]].attrs["max pri(us)"] / 1e6
     sample_freq = file_handling.get_sample_freq(tx_hdf5)

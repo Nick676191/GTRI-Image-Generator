@@ -11,7 +11,7 @@
 		"block_offset": 50,
         "antenna_file": "antenna_patterns/generic-40db.csv",
         "output_folder": "output_adv",
-        "output_returns": "returns.csv"
+        "output_returns": "returns_adv"
     },
     "ph1_settings": {
         "actions": {

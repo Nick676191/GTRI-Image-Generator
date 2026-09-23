@@ -49,7 +49,7 @@ class RadarSpec:
       * pri_us must sit inside the config dwell window (~950-1050 us)
       * pulse_dbm must exceed trigger_level_dBm (default -30) by a clear margin
     """
-    sample_rate: float = 200e6
+    sample_rate: float = 15000000
     center_hz: float = 3_000_000_000
     ref_level_dbm: float = 0.0
     scale_factor: float = 1.0
@@ -58,7 +58,7 @@ class RadarSpec:
     serial: str = "70100007"
     pri_us: float = 1000.0
     pw_us: float = 40.0
-    chirp_mhz: float = 20.0
+    chirp_mhz: float = 2
     pulse_dbm: float = -12.0
     noise_dbm: float = -58.0
     scan_deg: float = 360.0
