@@ -60,7 +60,7 @@ class RadarSpec:
     pw_us: float = 40.0
     chirp_mhz: float = 2
     pulse_dbm: float = -12.0
-    noise_dbm: float = -58.0
+    noise_dbm: float = -90
     scan_deg: float = 360.0
     az_stare_us: float = 2000.0
     az_block_deg: float = 3.0
