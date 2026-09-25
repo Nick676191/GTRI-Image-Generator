@@ -29,6 +29,6 @@ print(len(combinations))
 # test code
 RadarSpec.pri_us = 1000
 RadarSpec.pw_us = 20
-RadarSpec.chirp_mhz = 10
+RadarSpec.chirp_mhz = 2
 RadarSpec.pulse_dbm = -10
 generate(out_base="../../../iqGeneration/test/test_RADAR_iq", spec=RadarSpec)
