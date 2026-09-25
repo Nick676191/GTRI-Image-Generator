@@ -37,7 +37,7 @@
             "jammer_calibration_power_offset": -100,
             "jammer_range": 50000,
             "jammer_azimuth_deg": 45,
-            "skin_calibration_power_offset": 50,
+            "skin_calibration_power_offset": 20,
             "skin_rcs": -20,
             "skin_range": 100000,
             "skin_azimuth_deg": 0
