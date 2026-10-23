@@ -57,14 +57,14 @@ class RadarSpec:
     device: str = "SM200C"
     serial: str = "70100007"
     pri_us: float = 1000.0
-    pw_us: float = 40.0
+    pw_us: float = 10.0
     chirp_mhz: float = 2
     pulse_dbm: float = -12.0
     noise_dbm: float = -58
     scan_deg: float = 360.0
     az_stare_us: float = 2000.0
     az_block_deg: float = 3.0
-    guard_us: float = 200.0
+    guard_us: float = 2000.0
     seed: int = 1234
 
 

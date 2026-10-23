@@ -15,20 +15,20 @@ print(combinations[:5])
 print(len(combinations))
 
 
-# for i in range(len(combinations[:100])):
-#     RadarSpec.pri_us = combinations[i][0]
-#     RadarSpec.pw_us = combinations[i][1]
-#     RadarSpec.chirp_mhz = combinations[i][2]
-#     RadarSpec.pulse_dbm = combinations[i][3]
+for i in range(len(combinations[:10])):
+    RadarSpec.pri_us = combinations[i][0]
+    RadarSpec.pw_us = combinations[i][1]
+    RadarSpec.chirp_mhz = combinations[i][2]
+    RadarSpec.pulse_dbm = combinations[i][3]
 
-#     if RadarSpec.pri_us > RadarSpec.pw_us:
-#         generate(out_base=f"../../../iqGeneration/script_files_again/generated_file{i}_PRI{RadarSpec.pri_us}_PW{RadarSpec.pw_us}_Chirp{RadarSpec.chirp_mhz}_Pulse{RadarSpec.pulse_dbm}", spec=RadarSpec)
-#     else:
-#         continue
+    if RadarSpec.pri_us > RadarSpec.pw_us:
+        generate(out_base=f"../../../iqGeneration/test/generated_file{i}_PRI{RadarSpec.pri_us}_PW{RadarSpec.pw_us}_Chirp{RadarSpec.chirp_mhz}_Pulse{RadarSpec.pulse_dbm}", spec=RadarSpec)
+    else:
+        continue
 
 # test code
-RadarSpec.pri_us = 1000
-RadarSpec.pw_us = 20
-RadarSpec.chirp_mhz = 2
-RadarSpec.pulse_dbm = -10
-generate(out_base="../../../iqGeneration/test/test_RADAR_iq", spec=RadarSpec)
+# RadarSpec.pri_us = 500
+# RadarSpec.pw_us = 10
+# RadarSpec.chirp_mhz = 2
+# RadarSpec.pulse_dbm = -10
+# generate(out_base="../../../iqGeneration/test/test_RADAR_iq", spec=RadarSpec)
