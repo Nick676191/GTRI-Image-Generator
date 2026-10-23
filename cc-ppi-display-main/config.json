@@ -3,7 +3,7 @@
   "scenario_name": "testing",
   "log_level": "INFO",
   "files": {
-    "radar_iq": "/home/ealab-admin/Documents/ANUBIS/iqGeneration/test/generated_file9_PRI200_PW10_Chirp2_Pulse8.iq",
+    "radar_iq": "/home/ealab-admin/Documents/ANUBIS/iqGeneration/test_10/generated_file1_PRI400_PW100_Chirp-4.243_Pulse-10.5.iq",
     "jammer_iq": "/home/ealab-admin/Documents/ANUBIS/iqGeneration/test/noise_jammer_BW3.iq",
     "block_size_samples": 30000,
     "blocks_to_read": 0,
@@ -36,7 +36,7 @@
     "scenario": {
       "jammer_calibration_power_offset": 50,
       "jammer_range": 50000,
-      "jammer_azimuth_deg": 90,
+      "jammer_azimuth_deg": 45,
       "skin_calibration_power_offset": 45,
       "skin_rcs": -20,
       "skin_range": 100000,
