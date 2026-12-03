@@ -18,6 +18,7 @@ example-data/
 
 #any csv files generated as test data
 *.csv
+!generic-40db.csv
 
 ### Python ###
 # Byte-compiled / optimized / DLL files
